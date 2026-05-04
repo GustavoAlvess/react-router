@@ -1,0 +1,24 @@
+:root {
+  --primary: #4f46e5;      /* Roxo Moderno */
+  --primary-hover: #4338ca;
+  --dark: #0f172a;         /* Azul quase preto para Navbar/Footer */
+  --light-bg: #f8fafc;     /* Fundo levemente cinza */
+  --white: #ffffff;
+  --text-main: #334155;
+  --text-muted: #64748b;
+  --shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: var(--light-bg);
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+}
